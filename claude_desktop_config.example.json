@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "company-info": {
+      "command": "/ABSOLUTE/PATH/TO/mcp_practice/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/mcp_practice/server.py"]
+    }
+  }
+}
